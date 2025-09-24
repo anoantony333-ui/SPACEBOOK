@@ -1,0 +1,30 @@
+use CGI;
+use strict;
+use warnings;
+
+my $q = CGI->new;
+
+# Output header first
+print $q->header('text/html');
+
+# Get form data
+my $email = $q->param('email');
+my $password = $q->param('password');
+
+# Basic validation
+if (!$email || !$password) {
+    print "<html><body><h2 style='color:red;'>FILL IN</h2></body></html>";
+    exit;
+}
+
+# Save to file (simulated database)
+my $file = "/tmp/users.txt";  # Change path if needed
+open(my $fh, '>>', $file) or do {
+    print "<html><body><h2 style='color:red;'>Error saving account</h2></body></html>";
+    exit;
+};
+print $fh "Email: $email\nPassword: $password\n---\n";
+close($fh);
+
+# Respond with success
+print "<html><body><h2>Welcome, $email!</h2><p>Your account has been created.</p></body></html>";

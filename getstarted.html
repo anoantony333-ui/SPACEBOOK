@@ -1,0 +1,55 @@
+<html>
+<head>
+  <title>getstarted</title>
+  <link rel="stylesheet" href="GETSTARTED.CSS">
+  <script>
+    function checkFields() {
+      var email = document.getElementsByName("email")[0];
+      var password = document.getElementsByName("password")[0];
+      var emailText = document.getElementById("emailText");
+      var passText = document.getElementById("passText");
+
+      var valid = true;
+
+      if (email.value === "") {
+        emailText.style.display = "block";
+        valid = false;
+      } else {
+        emailText.style.display = "none";
+      }
+
+      if (password.value === "") {
+        passText.style.display = "block";
+        valid = false;
+      } else {
+        passText.style.display = "none";
+      }
+
+      return valid;
+    }
+  </script>
+</head>
+<body>
+  <div class="header"><h1>GETSTARTED!</h1></div>
+
+  <form class="container" method="post" action="/cgi-bin/signup.cgi" onsubmit="return checkFields()">
+    <h2>create your account</h2>
+
+    <input type="text" name="email" placeholder="email / gmail / browser account" autocomplete="email" required>
+    <div id="emailText" style="display:none; color:red; font-weight:bold; margin-top:5px;">
+      FILL IN
+    </div>
+
+    <input type="password" name="password" placeholder="password" autocomplete="new-password" required>
+    <div id="passText" style="display:none; color:red; font-weight:bold; margin-top:5px;">
+      FILL IN
+    </div>
+
+    <input type="submit" value="sign up" class="submit" style="background-color:purple; color:white; padding:10px; font-size:18px; border:none; cursor:pointer;">
+  </form>
+
+  <p>
+    WELCOME! fill this become a member and enjoy new feature with an early updates and dive in the world of space
+  </p>
+</body>
+</html>

@@ -1,0 +1,65 @@
+
+      body {
+      margin: 0;
+      font-family: impact;
+      background-image: url("sb.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .header {
+      color: white;
+      text-align: center;
+      font-size: 50px;
+      font-weight: bold;
+      padding: 20px;
+    }
+
+    .container {
+      width: 500px; /* made the black box bigger */
+      margin: 30px auto;
+      padding: 30px;
+      background-color: rgba(0, 0, 0, 0.7);
+      box-shadow: 0 0 10px black;
+      border-radius: 20px; /* curved shape */
+    }
+
+    .container h1 {
+      color: white;
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 20px;
+      border: 2px solid #ccc;
+      background-color: rgba(0, 0, 0, 0.5); /* glass-like black */
+      color: white;
+      border-radius: 10px; /* curved input edges */
+    }
+
+    .submit {
+      width: 100%;
+      padding: 10px;
+      background-color: purple; /* purple sign-up box */
+      color: white;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .submit:hover {
+      background-color: darkviolet;
+    }
+
+    p {
+     font-size:50px;
+      font-weight: bold;
+      color: white;
+      text-align: center;
+      margin-top: 30px;
+    }
